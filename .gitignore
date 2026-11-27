@@ -1,0 +1,5 @@
+*.pt
+*.pth
+*.pyc
+.env
+.cv_env/

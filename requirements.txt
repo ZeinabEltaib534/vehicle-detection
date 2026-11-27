@@ -1,0 +1,8 @@
+numpy==2.5.5
+opencv-python==5.1.0.95
+pillow==13.0.0
+streamlit==1.67.0
+ultralytics==8.4.220
+ultralytics-platform==0.1.121
+ultralytics-thop==2.2.5
+gdown
